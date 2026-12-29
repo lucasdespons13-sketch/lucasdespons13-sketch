@@ -16,7 +16,7 @@ Développeur et créateur de projets numériques, je passe de l'idée au produit
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,php,nodejs,python,firebase,mysql,git,github,discord" alt="Stack" />
+    <img src="https://skillicons.dev/icons?i=html,css,js,php,nodejs,python,firebase,mysql,git,github,discord,bash,discordjs,electron,gcp,npm,react,vscode" alt="Stack" />
   </a>
 </p>
 
